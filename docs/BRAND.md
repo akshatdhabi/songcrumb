@@ -22,7 +22,7 @@ Use `assets/app-icon.svg` as the editable master, `assets/mark.svg` for a monoch
 
 The default lyric panel is centered and flush beneath the macOS menu bar, with square top corners and gently rounded bottom corners. Monospaced lyrics use a medium active line and regular, faded context. Keep controls quiet. Unlocking attached mode enables interaction without moving the panel; Floating mode restores free positioning.
 
-The project page uses paper, plum and restrained terracotta, with expressive editorial headings. Its desktop illustration and preview words are original. It must be labelled as an illustration, rather than presented as a live service screenshot. Its playback controls operate that demo only.
+The [project page](https://akshatdhabi.github.io/songcrumb/) lives in the akshatdhabi.github.io repository. It is white with plum ink and one terracotta accent. Almost all other colour comes from the sky in its desktop illustration, which moves from morning to evening. The illustration and preview words are original. It must be labelled as an illustration, rather than presented as a live service screenshot. Its playback controls operate that demo only.
 
 ## Short introduction
 
@@ -32,4 +32,4 @@ MIT covers the original code, artwork and preview text. It does not license thir
 
 ## Documentation media
 
-`media/` contains real native app screenshots and a GIF encoded from native screenshot frames. The app was in original-text preview mode, with music connections disabled. These captures contain no commercial lyrics or personal listening history. The local project page’s desktop illustration is a separate, explicitly illustrative visual.
+`media/` contains real native app screenshots and a GIF encoded from native screenshot frames. The app was in original-text preview mode, with music connections disabled. These captures contain no commercial lyrics or personal listening history. `page-tour.gif` and the `scene-` images are captures of the project page. Its desktop illustration is a separate, explicitly illustrative visual.
