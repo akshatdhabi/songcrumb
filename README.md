@@ -1,14 +1,18 @@
 <p align="center">
-  <img src="docs/assets/readme-header.svg" width="100%" alt="Songcrumb: keep the words close.">
+  <img src="docs/assets/app-icon.svg" width="104" height="104" alt="Songcrumb app icon, a bitten record">
+</p>
+
+<h1 align="center">Songcrumb</h1>
+
+<p align="center">
+  <strong>Keep the words close.</strong><br>
+  Lyrics for whatever’s playing, right under your Mac’s menu bar.
 </p>
 
 <p align="center">
-  A few lines from your music, right beneath the menu bar.<br>
-  Native macOS. Automatic lyrics. A little room for your everyday soundtrack.
-</p>
-
-<p align="center">
-  <a href="https://github.com/akshatdhabi/songcrumb/releases/download/v1.1.0/Songcrumb-1.1.0-arm64.dmg"><strong>Download for Mac ↓</strong></a>
+  <a href="https://github.com/akshatdhabi/songcrumb/releases/download/v1.1.0/Songcrumb-1.1.0-arm64.dmg"><strong>Download for Mac</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://akshatdhabi.github.io/songcrumb/">Website</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/akshatdhabi/songcrumb/releases/download/v1.1.0/Songcrumb-1.1.0-arm64.zip">ZIP</a>
   &nbsp; · &nbsp;
@@ -18,21 +22,42 @@
 <p align="center"><sub>macOS 14+ · Apple Silicon (M1 and later) · v1.1 developer preview · MIT</sub></p>
 
 <p align="center">
-  <img src="docs/media/desktop-demo.gif" width="100%" alt="Illustrated Mac desktop with Songcrumb attached beneath the menu bar, scrolling and highlighting original demo lyrics.">
-  <br><sub>Illustrated desktop with original demo lyrics.</sub>
+  <a href="https://akshatdhabi.github.io/songcrumb/"><img src="docs/media/page-tour.gif" width="100%" alt="The Songcrumb website playing itself: a small Mac desktop goes from morning to evening while lyrics scroll beneath the menu bar."></a>
+  <br><sub>A tour of the website. The desktop is an illustration, and its song is made up.</sub>
 </p>
 
 ## What it does
 
 Play a song and Songcrumb finds its lyrics, then keeps three lines in view while you work. The current line glows and the rest fade back.
 
-| | |
-| :--- | :--- |
-| **Stays out of the way** | Attach it beneath the menu bar or float it anywhere. Lock it and clicks pass through to the app below. |
-| **Any screen** | Pick the monitor in Settings or the menu bar. It holds its place in full-screen apps and clears the camera notch. |
-| **Follows the song** | Synced lyrics scroll on time. Songs without timestamps show plain text, marked as unsynced. |
-| **Recovers on its own** | If the lyrics server hiccups, Songcrumb retries in the background. No alerts. |
-| **Yours to style** | Typeface, size, highlight colour, opacity and width. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/media/scene-in-time.png" alt="Illustration: the lyrics panel beneath the menu bar with the current line lit, above a music player.">
+      <br><strong>It keeps time with the song</strong><br>
+      Synced lyrics scroll on time. Songs without timestamps show plain text, marked as unsynced.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/media/scene-players.png" alt="Illustration: the same song playing in Apple Music, with the lyrics panel following it.">
+      <br><strong>Play it wherever you like</strong><br>
+      Spotify, Apple Music or YouTube Music. Switch players and the words keep up.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/media/scene-on-top.png" alt="Illustration: a to-do list window passing behind the lyrics panel.">
+      <br><strong>Your windows go under it</strong><br>
+      Attach it beneath the menu bar or float it anywhere. Lock it and clicks pass through to the app below.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/media/scene-settings.png" alt="Illustration: a wider lyrics panel with larger, peach-coloured lyrics in the evening.">
+      <br><strong>Set it, then forget it</strong><br>
+      Choose the typeface, size, highlight colour, opacity and width.
+    </td>
+  </tr>
+</table>
+
+It also works on **any screen**: pick the monitor in Settings or the menu bar, and it holds its place in full-screen apps and clears the camera notch. If the lyrics server hiccups, it **retries in the background** with no alerts.
 
 ## Works with
 
@@ -55,7 +80,7 @@ No account, no email, no API key, no analytics. Songcrumb reads the track detail
 YouTube Music needs the browser companion. Pairing takes a minute: see the [setup guide](docs/SETUP.md#set-up-youtube-music).
 
 <details>
-<summary><strong>Screenshots</strong></summary>
+<summary><strong>Screenshots of the real app</strong></summary>
 
 <br>
 <p align="center"><img src="docs/media/attached-overlay.png" width="560" alt="The native Songcrumb overlay showing original preview lyrics."></p>
